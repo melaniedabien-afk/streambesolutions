@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0C0C0C;
+  --fg: #ffffff;
+  --brand: #7A001F;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.card {
+  @apply bg-neutral-900/70 border border-neutral-800 rounded-2xl p-6 shadow;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm border;
+}
+
+.badge-success { @apply border-green-600/30 bg-green-600/10; }
+.badge-muted   { @apply border-neutral-600/30 bg-neutral-700/30; }
+.badge-na      { @apply border-neutral-600/30 bg-neutral-800/60; }
